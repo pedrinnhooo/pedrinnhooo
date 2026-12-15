@@ -55,11 +55,11 @@ class Developer {
         role = 'Mobile Software Engineer',
         location = 'São Paulo, Brazil',
         links = [
-          'LinkedIn':   ['https://www.linkedin.com/in/pedroruffo/'],
-          'Portfolio':  ['https://pedro-ruffodev.vercel.app/'],
-          'Pub.dev':    ['https://pub.dev/packages/still'],
-          'TryHackMe':  ['https://tryhackme.com/p/padin'],
-          'SecFocus':   ['https://www.secfocus.com.br'],
+          'LinkedIn'   :> 'https://www.linkedin.com/in/pedroruffo/',
+          'Portfolio'  :> 'https://pedro-ruffodev.vercel.app/',
+          'Pub.dev'    :> 'https://pub.dev/packages/still',
+          'TryHackMe'  :> 'https://tryhackme.com/p/padin',
+          'SecFocus'   :> 'https://www.secfocus.com.br',
         ],
         stack = {
           'Mobile': ['Flutter', 'Dart', 'iOS', 'Android'],
