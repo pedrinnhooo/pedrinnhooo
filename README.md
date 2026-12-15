@@ -41,42 +41,39 @@
 
 ##
 
-```dart
-
-class Developer {
+<pre><code>class Developer {
   final String name;
   final String role;
   final String location;
-  final List<String> links;
-  final Map<String, List<String>> stack;
+  final Map&lt;String, String&gt; links;
+  final Map&lt;String, List&lt;String&gt;&gt; stack;
 
   Developer()
       : name = 'Pedro Ruffo',
         role = 'Mobile Software Engineer',
         location = 'São Paulo, Brazil',
-        links = [
-          'LinkedIn'   :> 'https://www.linkedin.com/in/pedroruffo/',
-          'Portfolio'  :> 'https://pedro-ruffodev.vercel.app/',
-          'Pub.dev'    :> 'https://pub.dev/packages/still',
-          'TryHackMe'  :> 'https://tryhackme.com/p/padin',
-          'SecFocus'   :> 'https://www.secfocus.com.br',
-        ],
+        links = {
+          'LinkedIn'   : '<a href="https://www.linkedin.com/in/pedroruffo/">https://www.linkedin.com/in/pedroruffo/</a>',
+          'Portfolio'  : '<a href="https://pedro-ruffodev.vercel.app/">https://pedro-ruffodev.vercel.app/</a>',
+          'Pub.dev'    : '<a href="https://pub.dev/packages/still">https://pub.dev/packages/still</a>',
+          'TryHackMe'  : '<a href="https://tryhackme.com/p/padin">https://tryhackme.com/p/padin</a>',
+          'SecFocus'   : '<a href="https://www.secfocus.com.br">https://www.secfocus.com.br</a>',
+        },
         stack = {
           'Mobile': ['Flutter', 'Dart', 'iOS', 'Android'],
 
-          'Arch & State': ['Clean Architecture', 'BLoC', 'MobX', 'Provider', 'Riverpod', 'Microfrontend'],
+          'Arch &amp; State': ['Clean Architecture', 'BLoC', 'MobX', 'Provider', 'Riverpod', 'Microfrontend'],
 
           'Web': ['Vue.js', 'Nuxt.js', 'TypeScript', 'PHP'],
 
-          'Backend & Data': ['Firebase', 'SQL', 'Node.js', '.NET'],
+          'Backend &amp; Data': ['Firebase', 'SQL', 'Node.js', '.NET'],
 
-          'Cloud & Systems': ['AWS', 'Linux', 'Bash'],
+          'Cloud &amp; Systems': ['AWS', 'Linux', 'Bash'],
 
           'Design': ['Figma', 'Marvel App'],
 
           'Domains': ['Finance', 'iGaming'],
-          
+
           'AI': ['Artificial Intelligence'],
         };
-}
-```
+}</code></pre>
